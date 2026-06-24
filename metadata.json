@@ -1,0 +1,6 @@
+{
+  "name": "Mental Edge",
+  "description": "A minimalist psychology business newsletter blog featuring daily expert insights and personalized cognitive exercises.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
